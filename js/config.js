@@ -22,7 +22,9 @@ export const BRAND = {
   trainerTitle: 'Trainer & Assessor',
   contactEmail: 'you@example.com',
   abn: '',              // optional, e.g. '12 345 678 901'
-  logoUrl: '',          // optional, e.g. 'logo.png' placed next to index.html
+  logoUrl: 'assets/logo-dark.png',        // for white backgrounds (certificate, reports)
+  logoLightUrl: 'assets/logo-light.png',  // full lockup for green backgrounds (landing hero)
+  markLightUrl: 'assets/mark-light.png',  // icon only, for the top bar
 };
 
 // Defaults for new quotes. The trainer can edit all of these on each quote.

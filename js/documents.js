@@ -12,7 +12,7 @@ const toolbar = (back) => `<div class="row no-print" style="margin-bottom:1rem">
   <button class="btn" onclick="window.print()">Print / Save as PDF</button>
   <span class="small muted">In the print dialog choose "Save as PDF" to email it.</span></div>`;
 
-const logo = () => (BRAND.logoUrl ? `<img src="${esc(BRAND.logoUrl)}" alt="">` : '');
+const logo = (cls = '') => (BRAND.logoUrl ? `<img class="${cls}" src="${esc(BRAND.logoUrl)}" alt="">` : '');
 const RES = { competent: 'Competent', not_yet: 'Not yet competent', not_applicable: 'N/A', not_assessed: 'Not assessed' };
 
 async function load(enrId) {
@@ -99,7 +99,7 @@ function certificate(e, back) {
   view(`${toolbar(back)}
   ${sample ? '<div class="notice no-print">This is a <b>sample</b> of the certificate you\'ll receive. The date and certificate number are filled in when your trainer signs you off.</div>' : ''}
   <article class="cert">${sample ? '<div class="sample-mark">SAMPLE</div>' : ''}<div class="frame">
-    ${logo()}
+    ${logo('cert-logo')}
     <div class="eyebrow">${esc(BRAND.name)}</div>
     <h1>Certificate of Completion</h1>
     <div>This is to certify that</div>
