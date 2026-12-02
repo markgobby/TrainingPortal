@@ -117,7 +117,7 @@ async function renderTopbar() {
   side.innerHTML = '';
   if (!state.profile) {
     const loggedOut = !state.user;
-    bar.innerHTML = `<div class="inner"><a class="title" href="#/">${esc(BRAND.name)}</a>${loggedOut ? `<nav class="pubnav"><a href="#/">Home</a><a href="#/login">Sign in</a><a href="#/activate">Begin learning</a><a href="#/org-signup">Organisations</a></nav>` : ''}</div>`;
+    bar.innerHTML = `<div class="inner"><a class="title" href="#/"><img class="tb-logo" src="${esc(BRAND.markLightUrl)}" alt="">${esc(BRAND.name)}</a>${loggedOut ? `<nav class="pubnav"><a href="#/">Home</a><a href="#/login">Sign in</a><a href="#/activate">Begin learning</a><a href="#/org-signup">Organisations</a></nav>` : ''}</div>`;
     return;
   }
   const h = location.hash || '#/';
@@ -132,7 +132,7 @@ async function renderTopbar() {
         ${orgs.map((o) => `<option value="${o.id}" ${o.id === state.org ? 'selected' : ''}>${esc(o.name)}</option>`).join('')}</select></div>`;
     }
     bar.innerHTML = `<div class="inner"><button class="menubtn" id="menubtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
-      <a class="title" href="#/">${esc(BRAND.name)}</a><span class="who">${who}${role === 'admin' ? ' · Administrator' : ' · Organisation'}</span><button class="btn small ghost" id="logout">Sign out</button></div>`;
+      <a class="title" href="#/"><img class="tb-logo" src="${esc(BRAND.markLightUrl)}" alt="">${esc(BRAND.name)}</a><span class="who">${who}${role === 'admin' ? ' · Administrator' : ' · Organisation'}</span><button class="btn small ghost" id="logout">Sign out</button></div>`;
     side.innerHTML = `${orgBlock}<nav>${navHtml(role === 'admin' ? NAV_ADMIN : NAV_ORG, h)}</nav>`;
     $('#menubtn').onclick = () => { const o = document.body.classList.toggle('nav-open'); $('#menubtn').setAttribute('aria-expanded', o); };
     side.onclick = (e) => { if (e.target.closest('a')) document.body.classList.remove('nav-open'); };
@@ -143,7 +143,7 @@ async function renderTopbar() {
     };
   } else {
     const guest = state.user?.is_anonymous;
-    bar.innerHTML = `<div class="inner"><a class="title" href="#/">${esc(BRAND.name)}</a>
+    bar.innerHTML = `<div class="inner"><a class="title" href="#/"><img class="tb-logo" src="${esc(BRAND.markLightUrl)}" alt="">${esc(BRAND.name)}</a>
       <span class="who">${who}</span>
       <button class="btn small ghost" id="logout">${guest ? 'End demo' : 'Sign out'}</button></div>
       ${guest ? '<div class="guestbar">Demo mode: explore freely. Nothing you do here is real or kept.</div>' : ''}`;

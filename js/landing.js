@@ -34,6 +34,7 @@ export function landingView() {
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
+        <img class="hero-logo" src="${esc(BRAND.logoLightUrl)}" alt="Mark Gobby Health Quality Partnership">
         <p class="eyebrow">${esc(BRAND.tagline)}</p>
         <h1>Competency-based training for high intensity support workers</h1>
         <p class="lead">Workbooks, knowledge assessment, observed practical assessment and certification, in one place for your organisation.</p>
