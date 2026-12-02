@@ -17,7 +17,7 @@ export const LEARNER_EMAIL_DOMAIN = 'learner.local';
 
 export const BRAND = {
   name: 'High Intensity Supports Training',
-  tagline: 'NDIS High Intensity Daily Personal Activities',
+  tagline: 'NDIS High Intensity Supports',
   trainerName: 'Your Name',
   trainerTitle: 'Trainer & Assessor',
   contactEmail: 'you@example.com',
