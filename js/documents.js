@@ -116,3 +116,10 @@ function certificate(e, back) {
     </div>
   </div></article>`);
 }
+
+// Public dummy certificate: no login, no database.
+export function sampleCertificate() {
+  certificate({ status: 'sample', profiles: { full_name: 'Sample Learner' },
+    title: 'High Intensity Supports: Core Skills for Support Workers', packages: null,
+    organisations: { name: 'Demo Organisation' } }, '#/');
+}

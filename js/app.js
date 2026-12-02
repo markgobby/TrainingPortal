@@ -322,6 +322,7 @@ export async function render() {
   $('#app').classList.remove('landing');
   if (h === '#/newpass') return newPasswordView();
   if (h === '#/try') return tryDemo();
+  if (h === '#/sample-certificate') { await renderTopbar(); docs ||= await import('./documents.js'); return docs.sampleCertificate(); }
   if (!state.user) {
     await renderTopbar();
     if (h === '#/' || h === '') { const m = await import('./landing.js'); return m.landingView(); }
