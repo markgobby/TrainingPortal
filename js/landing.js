@@ -41,6 +41,7 @@ export function landingView() {
         <div class="cta-row">
           <a class="btn lg light" href="#/activate">Begin learning</a>
           <a class="btn lg ghost" href="#/login">Sign in</a>
+          <a class="btn lg ghost" href="#/try">Try a demo</a>
         </div>
         <p class="hero-note">First time? Use the username and class code given at your training session.</p>
       </div>
