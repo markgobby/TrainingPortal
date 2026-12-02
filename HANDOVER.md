@@ -4,7 +4,7 @@ These steps are for the new owner. Everything is set up under **your** accounts,
 
 ## 1. GitHub – store the code
 1. Sign in at github.com, or create a free account.
-2. Create a new **private** repository named `ndis-training-portal`.
+2. Create a new **private** repository named `TrainingPortal`.
 3. Choose **Add file → Upload files**, then drag in everything from the unzipped `ndis-training` folder, including `CLAUDE.md`. Commit.
 
 ## 2. Supabase – database and logins
@@ -13,16 +13,16 @@ These steps are for the new owner. Everything is set up under **your** accounts,
 3. Commit the updated `js/config.js` to GitHub.
 
 ## 3. Publish the site
-Follow README step 5 (Netlify or Vercel). Connect it to **your** GitHub repo so every change you commit goes live automatically.
+Follow README step 5 (GitHub Pages). Connect it to **your** GitHub repo so every change you commit goes live automatically.
 
 ## 4. Connect your Claude account
 In Claude, open **Settings → Connectors**:
-1. Connect **GitHub** and give it access to the `ndis-training-portal` repo.
+1. Connect **GitHub** and give it access to the `TrainingPortal` repo.
 2. Connect **Supabase** and sign in with your Supabase account.
 
 Then start a new chat, attach the repo, and paste:
 
-> I own the NDIS training portal in my GitHub repo `ndis-training-portal`, with its database in my Supabase project. Read CLAUDE.md in the repo for context, then confirm you can see both the repo and the Supabase project.
+> I own the NDIS training portal in my GitHub repo `TrainingPortal`, with its database in my Supabase project. Read CLAUDE.md in the repo for context, then confirm you can see both the repo and the Supabase project.
 
 Claude will then be able to make code changes, run database updates and check logs for you.
 

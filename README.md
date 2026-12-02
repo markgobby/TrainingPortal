@@ -34,13 +34,11 @@ The publishable key is designed to be public. All data is protected by the row-l
 3. Commit.
 
 ### 5. Publish it (free)
-**Netlify** (simplest): go to **Add new site → Import from GitHub** and pick the repo.
-- Build command: *(leave blank)*
-- Publish directory: `/`
+**GitHub Pages** (free, used for the live site): in the repo go to **Settings → Pages**, set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, then Save. Every merge to main goes live automatically.
 
-Vercel works the same way: choose framework **Other**, with no build command.
+You'll get a web address like `https://<your-github-name>.github.io/TrainingPortal/`. You can add your own domain later.
 
-You'll get a web address like `https://your-site.netlify.app`. You can add your own domain later.
+Cloudflare Pages and Vercel also work: no build command, publish directory `/`.
 
 ### 6. Tell Supabase your web address
 Go to **Authentication → URL Configuration**:
