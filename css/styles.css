@@ -385,3 +385,12 @@ body.has-side #sidebar { position: fixed; top: 52px; left: 0; bottom: 0; width: 
 .cert-logo { height: 84px; width: auto; margin-bottom: .6rem; }
 .cert .frame { padding: 1.2rem 3rem; }
 .doc header img { max-height: 64px; }
+
+/* mobile top bar (signed out): logo only, links on one line */
+@media (max-width: 640px) {
+  #topbar .inner:has(.pubnav) { padding: 0 .75rem; gap: .5rem; }
+  #topbar .inner:has(.pubnav) .title { font-size: 0; flex: none; margin-right: 0; }
+  #topbar .pubnav { flex-wrap: nowrap; white-space: nowrap; gap: 0; margin-left: auto; }
+  #topbar .pubnav a { padding: .35rem .5rem; font-size: .8rem; }
+  #topbar .pubnav a[href="#/"] { display: none; }
+}
